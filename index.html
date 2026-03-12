@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Rotating Lounge Chair</title>
+
+<style>
+
+body{
+font-family:"Century Gothic", Arial, sans-serif;
+margin:0;
+background:#f4f4f4;
+color:#333;
+}
+
+header{
+background:#111;
+color:white;
+text-align:center;
+padding:70px 20px;
+}
+
+header h1{
+font-size:46px;
+margin-bottom:10px;
+}
+
+header p{
+font-size:20px;
+opacity:0.85;
+}
+
+.section{
+width:85%;
+max-width:1200px;
+margin:auto;
+padding:60px 0;
+}
+
+.section h2{
+font-size:34px;
+margin-bottom:25px;
+}
+
+.concept{
+background:white;
+padding:30px;
+margin-bottom:50px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+.concept p{
+line-height:1.6;
+}
+
+.images{
+display:flex;
+gap:20px;
+margin-top:25px;
+}
+
+.images img{
+width:50%;
+height:auto;
+object-fit:contain;
+border-radius:8px;
+background:#eee;
+}
+
+.vote-box{
+background:white;
+padding:40px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+text-align:center;
+}
+
+.vote-box button{
+padding:12px 25px;
+margin:10px;
+font-size:16px;
+border:none;
+border-radius:6px;
+cursor:pointer;
+background:#111;
+color:white;
+}
+
+.vote-box button:hover{
+background:#444;
+}
+
+.result{
+margin-top:20px;
+font-size:18px;
+font-weight:bold;
+}
+
+.vote-results{
+margin-top:25px;
+font-size:18px;
+}
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:30px;
+margin-top:50px;
+}
+
+</style>
+
+<script>
+
+let votesA = 0;
+let votesB = 0;
+let votesC = 0;
+
+function vote(concept){
+
+if(concept === 'A'){
+votesA++;
+}
+
+if(concept === 'B'){
+votesB++;
+}
+
+if(concept === 'C'){
+votesC++;
+}
+
+document.getElementById("result").innerHTML =
+"Thank you for voting!";
+
+document.getElementById("votesA").innerHTML = votesA;
+document.getElementById("votesB").innerHTML = votesB;
+document.getElementById("votesC").innerHTML = votesC;
+
+}
+
+</script>
+
+</head>
+
+<body>
+
+<header>
+<h1>Rotating Lounge Chair</h1>
+<p>Exploring transformable seating through rotation and adaptable design</p>
+</header>
+
+<div class="section">
+
+<h2>Project Overview</h2>
+
+<p>
+This project explores the design of transformable furniture for compact living environments. 
+The goal is to create seating that can adapt to different activities while maintaining a clear and simple interaction.
+Instead of complex mechanisms, the design focuses on physical rotation and modularity to create multiple seating configurations.
+Three different concepts were developed using AI tools to explore different approaches to transformable furniture design.
+</p>
+
+</div>
+
+
+<div class="section">
+
+<h2>Concept A — Rotating Chaise / Bench</h2>
+
+<div class="concept">
+
+<p>
+This concept explores a chaise lounge that transforms into a two-person bench simply by rotating the object 180 degrees.
+The design focuses on simplicity and clear functionality, allowing the user to quickly change the seating configuration.
+</p>
+
+<div class="images">
+<img src="image01.png">
+<img src="image02.png">
+</div>
+
+</div>
+
+
+<h2>Concept B — Modular Cushion Lounge</h2>
+
+<div class="concept">
+
+<p>
+This concept investigates modular functionality through interchangeable foam seating elements.
+The chaise lounge can change its function by replacing the upholstered foam module, allowing the furniture to adapt to different uses.
+</p>
+
+<div class="images">
+<img src="image03.png">
+<img src="image04.png">
+</div>
+
+</div>
+
+
+<h2>Concept C — Multi-Position Rotating Chair</h2>
+
+<div class="concept">
+
+<p>
+This concept focuses on a geometric metal structure that creates multiple seating positions through rotation.
+The object can function as an upright chair, a reclined chair, or a chaise lounge depending on its orientation.
+</p>
+
+<div class="images">
+<img src="image05.png">
+<img src="image06.png">
+</div>
+
+</div>
+
+</div>
+
+
+<div class="section">
+
+<h2>AI Assisted Design Process</h2>
+
+<p>
+Artificial intelligence tools were used during the conceptual stage of the project to explore different design directions and generate visual proposals. 
+AI-assisted prompts helped create early product visualizations, allowing rapid exploration of form, structure, and materials.
+These results were then evaluated critically to compare usability, ergonomics, and structural clarity between concepts.
+AI therefore acted as a creative support tool within a structured design workflow rather than replacing the designer’s decision-making process.
+</p>
+
+</div>
+
+
+<div class="section">
+
+<h2>Vote Your Favourite Concept</h2>
+
+<div class="vote-box">
+
+<p>Which concept do you like the most?</p>
+
+<button onclick="vote('A')">Concept A</button>
+<button onclick="vote('B')">Concept B</button>
+<button onclick="vote('C')">Concept C</button>
+
+<div id="result" class="result"></div>
+
+<div class="vote-results">
+
+<p>Concept A — <span id="votesA">0</span> votes</p>
+<p>Concept B — <span id="votesB">0</span> votes</p>
+<p>Concept C — <span id="votesC">0</span> votes</p>
+
+</div>
+
+</div>
+
+</div>
+
+
+<footer>
+AI Assisted Product Design Workshop
+</footer>
+
+</body>
+</html>
